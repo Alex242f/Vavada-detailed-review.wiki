@@ -1,0 +1,6 @@
+[Vavada](https://kirasir74.ru/) is an online casino that was created in 2020 and has already managed to gain popularity among players. The casino offers a wide selection of games from leading developers, interesting bonuses and promotions, as well as convenient ways to deposit and withdraw funds.
+The gaming range at Vavada Casino includes more than 2000 games from manufacturers such as NetEnt, Microgaming, Play'n Go, Quickspin, Yggdrasil, Evolution Gaming and others. Here you will find slots, roulette, blackjack, baccarat and other games. Also, the casino features live dealer games.
+Casino Vavada bonus program includes a welcome bonus in the form of free spins and a cash bonus on your first deposit, as well as regular promotions and tournaments with prizes.
+Methods such as bank cards, e-wallets, mobile payments and cryptocurrencies are available for deposits and withdrawals. The replenishment and withdrawal process is fast and without delays.
+Vavada casino has a license Curacao and guarantees the safety and privacy of players. Casino technical support is available 24 hours a day and is ready to help with any questions.
+Overall, Vavada is a reliable and quality online casino with an excellent selection of games and interesting bonuses.
